@@ -25,7 +25,7 @@ classifiers = [
     "Topic :: Security",
 ]
 dependencies = [
-    "mcp>=2.3,<3",
+    "mcp>=2.3.0,<3",
     "telethon>=1.45,<2",
 ]
 
